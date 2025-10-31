@@ -1,5 +1,5 @@
 {
-  "name": "mcp-magic-ui",
+  "name": "@iflow-mcp/mcp-magic-ui",
   "version": "1.0.0",
   "description": "MCP server for Magic UI components",
   "main": "dist/index.js",
